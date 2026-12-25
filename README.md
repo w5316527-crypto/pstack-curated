@@ -30,3 +30,4 @@
 | typescript-best-practices | 类型系统与边界验证规则及代码示例 | [中文备注](notes/typescript-best-practices.zh-CN.md) | [完整目录](skills/typescript-best-practices/)，含示例；**两个原则依赖待评审** |
 | figure-it-out | 无现成流程时设计可审计工作流 | [中文备注](notes/figure-it-out.zh-CN.md) | [原始 Skill](skills/figure-it-out/SKILL.md)，已核验 SHA；**框架依赖较多** |
 | show-me-your-work | 追加式 TSV 决策日志与证据审计 | [中文备注](notes/show-me-your-work.zh-CN.md) | [完整目录](skills/show-me-your-work/)，含 TSV 模板和 log.sh；已核验源文件 SHA |
+| create-verification-skill | 生成项目级真实行为验证技能 | [中文备注](notes/create-verification-skill.zh-CN.md) | [完整目录](skills/create-verification-skill/)，含 3 个功能地图示例；已核验源文件 SHA |
