@@ -24,3 +24,4 @@
 | sharpen | 深化提示词、原始材料与独立验证 | [中文备注](notes/sharpen.zh-CN.md) | [原始 Skill](skills/sharpen/SKILL.md)，已核验源文件 SHA |
 | reframe | 用专业术语重新命名和描述问题 | [中文备注](notes/reframe.zh-CN.md) | [原始 Skill](skills/reframe/SKILL.md)，已核验源文件 SHA |
 | why | 从历史记录解释设计动机与取舍 | [中文备注](notes/why.zh-CN.md) | [原始 Skill](skills/why/SKILL.md)，已核验源文件 SHA |
+| teach | 分层次解释机制、原因与渐进图 | [中文备注](notes/teach.zh-CN.md) | [原始 Skill](skills/teach/SKILL.md)，已核验 SHA；**how、unslop 依赖未收录** |
