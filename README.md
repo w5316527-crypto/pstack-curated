@@ -20,3 +20,4 @@
 | 条目 | 定位 | 中文备注 | 收录内容 |
 | --- | --- | --- | --- |
 | poteto-help | 插件导航、提示词指南与故障排查 | [中文备注](notes/poteto-help.zh-CN.md) | [完整目录](skills/poteto-help/)，含 SKILL、提示词指南和提示词模板 |
+| in-your-own-words | 开始前复述目标与问题 | [中文备注](notes/in-your-own-words.zh-CN.md) | **不收录原文**，仅保留[源文件链接](https://github.com/cursor/plugins/blob/main/pstack/skills/in-your-own-words/SKILL.md) |
