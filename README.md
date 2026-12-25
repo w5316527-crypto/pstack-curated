@@ -33,3 +33,4 @@
 | create-verification-skill | 生成项目级真实行为验证技能 | [中文备注](notes/create-verification-skill.zh-CN.md) | [完整目录](skills/create-verification-skill/)，含 3 个功能地图示例；已核验源文件 SHA |
 | maintain-verification-skill | 验证技能的源码与实跑维护闭环 | [中文备注](notes/maintain-verification-skill.zh-CN.md) | [原始 Skill](skills/maintain-verification-skill/SKILL.md)，已核验源文件 SHA |
 | create-formal-verification-skill | 高风险属性的形式化验证生成器 | [中文备注](notes/create-formal-verification-skill.zh-CN.md) | [原始 Skill](skills/create-formal-verification-skill/SKILL.md)，已核验 SHA；含 AI 助手适用性与成本备注 |
+| maintain-formal-verification-skill | 防止形式化验证与当前代码脱节 | [中文备注](notes/maintain-formal-verification-skill.zh-CN.md) | [原始 Skill](skills/maintain-formal-verification-skill/SKILL.md)，已核验源文件 SHA |

@@ -2,7 +2,7 @@
 
 ## 收录信息
 
-- 用户备注：收录；同时询问是否只适用于工程或数学、AI 助手能否使用及成本。
+- 用户备注：收录；同时询问是否只适用于工程或数学、AI 助手能否使用及成本；后续要求与第 18 项一起下载 ZIP。
 - 推荐级别：4/5，作为高风险规则的专业参考收录。
 - 原项目：https://github.com/cursor/plugins/tree/main/pstack
 - 原始文件：https://github.com/cursor/plugins/blob/main/pstack/skills/create-formal-verification-skill/SKILL.md
@@ -31,4 +31,4 @@
 - 有界验证不能外推到无限输入，模型抽象不当仍可能漏掉真实缺陷。
 - 适合关键的小范围属性，不替代全部测试和现有回归。
 - TLA+ 结果阅读还依赖后续 statechart 条目。
-- 用户本次只要求收录到 GitHub，未要求制作本地下载 ZIP。
+- 用户后续已要求制作本地下载 ZIP。
